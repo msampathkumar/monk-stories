@@ -58,7 +58,7 @@ Rules:
 | [x] 2026-11-26 | the-merchant-of-seri | The Merchant of Seri | Jataka Tales | Jataka Tales | Serivanija Jataka, No. 3 (UNVERIFIED) | SeriMerchant | Recognizing genuine assets that others dismiss as worthless brass |
 | [x] 2026-11-27 | the-wise-crab | The Wise Crab and the Crane | Panchatantra | Panchatantra | Book 1 (Mitra-bheda) (UNVERIFIED) | WiseCrab | Seeing through false benevolence when the ecosystem dries up |
 | [x] 2026-11-28 | the-quail-and-the-falcon | The Quail and the Falcon | Jataka Tales | Jataka Tales | Vattaka Jataka variant (UNVERIFIED) | QuailFalcon | Staying rooted in core competence while predators circle |
-| [ ] | the-frog-and-the-ox | The Frog and the Ox | Panchatantra | Panchatantra | Book 3 (UNVERIFIED) | PuffedOx | Inflated ego puffing itself up to match leadership size until it bursts |
+| [x] 2026-11-29 | the-frog-and-the-ox | The Frog and the Ox | Panchatantra | Panchatantra | Book 3 (UNVERIFIED) | PuffedOx | Inflated ego puffing itself up to match leadership size until it bursts |
 | [ ] | the-tiger-and-the-mouse | The Tiger and the Mouse | Panchatantra | Panchatantra | Book 2 (UNVERIFIED) | GratefulTiger | Repaying help across organizational levels when power dynamics invert |
 | [ ] | the-serpent-and-the-frogs | The Serpent and the Frogs | Panchatantra | Panchatantra | Book 2 (UNVERIFIED) | ExhaustedFrogs | Inviting a dangerous consultant to eliminate rivals only to be consumed next |
 | [ ] | the-monkey-and-the-wedge | The Monkey and the Wedge | Panchatantra | Panchatantra | Book 1 (UNVERIFIED) | CarvedWedge | Meddling in systems and processes you do not understand and trapping yourself |
