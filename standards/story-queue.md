@@ -62,5 +62,5 @@ Rules:
 | [x] 2026-11-30 | the-tiger-and-the-mouse | The Tiger and the Mouse | Panchatantra | Panchatantra | Book 2 (UNVERIFIED) | GratefulTiger | Repaying help across organizational levels when power dynamics invert |
 | [x] 2026-12-01 | the-serpent-and-the-frogs | The Serpent and the Frogs | Panchatantra | Panchatantra | Book 2 (UNVERIFIED) | ExhaustedFrogs | Inviting a dangerous consultant to eliminate rivals only to be consumed next |
 | [x] 2026-12-02 | the-monkey-and-the-wedge | The Monkey and the Wedge | Panchatantra | Panchatantra | Book 1 (UNVERIFIED) | CarvedWedge | Meddling in systems and processes you do not understand and trapping yourself |
-| [ ] | the-hare-in-the-moon | The Hare in the Moon | Jataka Tales | Jataka Tales | Sasa Jataka, No. 316 (UNVERIFIED) | MoonHare | Ultimate self-sacrifice and devotion recognized across time |
+| [x] 2026-12-03 | the-hare-in-the-moon | The Hare in the Moon | Jataka Tales | Jataka Tales | Sasa Jataka, No. 316 (UNVERIFIED) | MoonHare | Ultimate self-sacrifice and devotion recognized across time |
 <!-- QUEUE:END -->
