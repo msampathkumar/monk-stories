@@ -63,7 +63,7 @@ Rules:
 | [x] 2026-12-01 | the-serpent-and-the-frogs | The Serpent and the Frogs | Panchatantra | Panchatantra | Book 2 (UNVERIFIED) | ExhaustedFrogs | Inviting a dangerous consultant to eliminate rivals only to be consumed next |
 | [x] 2026-12-02 | the-monkey-and-the-wedge | The Monkey and the Wedge | Panchatantra | Panchatantra | Book 1 (UNVERIFIED) | CarvedWedge | Meddling in systems and processes you do not understand and trapping yourself |
 | [x] 2026-12-03 | the-hare-in-the-moon | The Hare in the Moon | Jataka Tales | Jataka Tales | Sasa Jataka, No. 316 (UNVERIFIED) | MoonHare | Ultimate self-sacrifice and devotion recognized across time |
-| [ ] | the-loyal-mongoose | The Loyal Mongoose | Panchatantra | Panchatantra | Book 5 (Aparikshitakarakam) (UNVERIFIED) | Mongoose | Acting in haste on unverified suspicions before assessing the whole situation |
+| [x] 2026-12-05 | the-loyal-mongoose | The Loyal Mongoose | Panchatantra | Panchatantra | Book 5 (Aparikshitakarakam) (UNVERIFIED) | Mongoose | Acting in haste on unverified suspicions before assessing the whole situation |
 | [ ] | the-heron-and-the-crab | The Heron and the Crab | Panchatantra | Panchatantra | Book 1 (Mitra-bheda) (UNVERIFIED) | Crab | Turning the tables on a deceitful predator who relied on your compliance |
 | [ ] | the-woodpecker-and-the-lion | The Woodpecker and the Lion | Jataka Tales | Jataka Tales | Jataka No. 308 (UNVERIFIED) | Woodpecker | Extracting a benefit from an ungrateful authority figure at your own risk |
 | [ ] | the-blind-man-and-lame-man | The Blind Man and the Lame Man | Buddhist Parables | Buddhist Parables | Udana Commentary (UNVERIFIED) | BlindMan | Combining complementary individual weaknesses into an effective collaborative unit |
