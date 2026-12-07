@@ -66,6 +66,6 @@ Rules:
 | [x] 2026-12-05 | the-loyal-mongoose | The Loyal Mongoose | Panchatantra | Panchatantra | Book 5 (Aparikshitakarakam) (UNVERIFIED) | Mongoose | Acting in haste on unverified suspicions before assessing the whole situation |
 | [ ] | the-heron-and-the-crab | The Heron and the Crab | Panchatantra | Panchatantra | Book 1 (Mitra-bheda) (UNVERIFIED) | Crab | Turning the tables on a deceitful predator who relied on your compliance |
 | [x] 2026-12-06 | the-woodpecker-and-the-lion | The Woodpecker and the Lion | Jataka Tales | Jataka Tales | Jataka No. 308 (UNVERIFIED) | Woodpecker | Extracting a benefit from an ungrateful authority figure at your own risk |
-| [ ] | the-blind-man-and-lame-man | The Blind Man and the Lame Man | Buddhist Parables | Buddhist Parables | Udana Commentary (UNVERIFIED) | BlindMan | Combining complementary individual weaknesses into an effective collaborative unit |
+| [x] 2026-12-07 | the-blind-man-and-lame-man | The Blind Man and the Lame Man | Buddhist Parables | Buddhist Parables | Udana Commentary (UNVERIFIED) | BlindMan | Combining complementary individual weaknesses into an effective collaborative unit |
 | [ ] | the-king-and-the-poor-weaver | The King and the Poor Weaver | Panchatantra & Chanakya | Panchatantra & Chanakya | Traditional Lore (UNVERIFIED) | Weaver | Valuing craftsmanship and deep domain expertise over empty administrative titles |
 <!-- QUEUE:END -->
