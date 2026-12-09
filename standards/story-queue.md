@@ -64,8 +64,14 @@ Rules:
 | [x] 2026-12-02 | the-monkey-and-the-wedge | The Monkey and the Wedge | Panchatantra | Panchatantra | Book 1 (UNVERIFIED) | CarvedWedge | Meddling in systems and processes you do not understand and trapping yourself |
 | [x] 2026-12-03 | the-hare-in-the-moon | The Hare in the Moon | Jataka Tales | Jataka Tales | Sasa Jataka, No. 316 (UNVERIFIED) | MoonHare | Ultimate self-sacrifice and devotion recognized across time |
 | [x] 2026-12-05 | the-loyal-mongoose | The Loyal Mongoose | Panchatantra | Panchatantra | Book 5 (Aparikshitakarakam) (UNVERIFIED) | Mongoose | Acting in haste on unverified suspicions before assessing the whole situation |
-| [ ] | the-heron-and-the-crab | The Heron and the Crab | Panchatantra | Panchatantra | Book 1 (Mitra-bheda) (UNVERIFIED) | Crab | Turning the tables on a deceitful predator who relied on your compliance |
+| [x] 2026-10-17 | the-heron-and-the-crab | The Heron and the Crab | Panchatantra | Panchatantra | Book 1 (Mitra-bheda) (UNVERIFIED) | Crab | Turning the tables on a deceitful predator who relied on your compliance |
 | [x] 2026-12-06 | the-woodpecker-and-the-lion | The Woodpecker and the Lion | Jataka Tales | Jataka Tales | Jataka No. 308 (UNVERIFIED) | Woodpecker | Extracting a benefit from an ungrateful authority figure at your own risk |
 | [x] 2026-12-07 | the-blind-man-and-lame-man | The Blind Man and the Lame Man | Buddhist Parables | Buddhist Parables | Udana Commentary (UNVERIFIED) | BlindMan | Combining complementary individual weaknesses into an effective collaborative unit |
 | [x] 2026-12-08 | the-king-and-the-poor-weaver | The King and the Poor Weaver | Panchatantra & Chanakya | Panchatantra & Chanakya | Traditional Lore (UNVERIFIED) | Weaver | Valuing craftsmanship and deep domain expertise over empty administrative titles |
+| [x] 2026-12-09 | the-jackal-and-the-drum | The Jackal and the Wooden Drum | Panchatantra | Panchatantra | Book 3 (Karakolukiyam) (UNVERIFIED) | WoodenDrum | Making noise without substance to intimidate rivals until the emptiness is exposed |
+| [ ] | the-pundit-and-the-boatman | The Pundit and the Boatman | Vedas & Upanishads | Traditional Advaita Lore | Traditional Lore (UNVERIFIED) | Boatman | Academic credentials failing completely when facing a practical domain-specific reality check |
+| [ ] | the-tree-deity-and-woodcutter | The Tree Deity and the Woodcutter | Jataka Tales | Jataka Tales | Rukkhadhamma Jataka, No. 74 (UNVERIFIED) | Dryad | Solidarity among team members protecting their shared ecosystem against destructive exploitation |
+| [ ] | the-cat-and-the-birds | The Cat and the Partridge | Panchatantra | Panchatantra | Book 3 (UNVERIFIED) | Partridge | False piety masking opportunistic exploitation of trust |
+| [ ] | the-brahmin-and-the-pots | The Brahmin and the Pots of Rice | Panchatantra | Panchatantra | Book 5 (Aparikshitakarakam) (UNVERIFIED) | Svapnakatha | Daydreaming about future gains while ignoring immediate execution |
+
 <!-- QUEUE:END -->
