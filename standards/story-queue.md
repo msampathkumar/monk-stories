@@ -70,7 +70,7 @@ Rules:
 | [x] 2026-12-08 | the-king-and-the-poor-weaver | The King and the Poor Weaver | Panchatantra & Chanakya | Panchatantra & Chanakya | Traditional Lore (UNVERIFIED) | Weaver | Valuing craftsmanship and deep domain expertise over empty administrative titles |
 | [x] 2026-12-09 | the-jackal-and-the-drum | The Jackal and the Wooden Drum | Panchatantra | Panchatantra | Book 3 (Karakolukiyam) (UNVERIFIED) | WoodenDrum | Making noise without substance to intimidate rivals until the emptiness is exposed |
 | [x] 2026-12-10 | the-pundit-and-the-boatman | The Pundit and the Boatman | Vedas & Upanishads | Traditional Advaita Lore | Traditional Lore (UNVERIFIED) | Boatman | Academic credentials failing completely when facing a practical domain-specific reality check |
-| [ ] | the-tree-deity-and-woodcutter | The Tree Deity and the Woodcutter | Jataka Tales | Jataka Tales | Rukkhadhamma Jataka, No. 74 (UNVERIFIED) | Dryad | Solidarity among team members protecting their shared ecosystem against destructive exploitation |
+| [x] 2026-12-11 | the-tree-deity-and-woodcutter | The Tree Deity and the Woodcutter | Jataka Tales | Jataka Tales | Rukkhadhamma Jataka, No. 74 (UNVERIFIED) | Dryad | Solidarity among team members protecting their shared ecosystem against destructive exploitation |
 | [ ] | the-cat-and-the-birds | The Cat and the Partridge | Panchatantra | Panchatantra | Book 3 (UNVERIFIED) | Partridge | False piety masking opportunistic exploitation of trust |
 | [ ] | the-brahmin-and-the-pots | The Brahmin and the Pots of Rice | Panchatantra | Panchatantra | Book 5 (Aparikshitakarakam) (UNVERIFIED) | Svapnakatha | Daydreaming about future gains while ignoring immediate execution |
 
