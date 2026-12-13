@@ -72,6 +72,6 @@ Rules:
 | [x] 2026-12-10 | the-pundit-and-the-boatman | The Pundit and the Boatman | Vedas & Upanishads | Traditional Advaita Lore | Traditional Lore (UNVERIFIED) | Boatman | Academic credentials failing completely when facing a practical domain-specific reality check |
 | [x] 2026-12-11 | the-tree-deity-and-woodcutter | The Tree Deity and the Woodcutter | Jataka Tales | Jataka Tales | Rukkhadhamma Jataka, No. 74 (UNVERIFIED) | Dryad | Solidarity among team members protecting their shared ecosystem against destructive exploitation |
 | [x] 2026-12-12 | the-cat-and-the-birds | The Cat and the Partridge | Panchatantra | Panchatantra | Book 3 (UNVERIFIED) | Partridge | False piety masking opportunistic exploitation of trust |
-| [ ] | the-brahmin-and-the-pots | The Brahmin and the Pots of Rice | Panchatantra | Panchatantra | Book 5 (Aparikshitakarakam) (UNVERIFIED) | Svapnakatha | Daydreaming about future gains while ignoring immediate execution |
+| [x] 2026-12-13 | the-brahmin-and-the-pots | The Brahmin and the Pots of Rice | Panchatantra | Panchatantra | Book 5 (Aparikshitakarakam) (UNVERIFIED) | Svapnakatha | Daydreaming about future gains while ignoring immediate execution |
 
 <!-- QUEUE:END -->
