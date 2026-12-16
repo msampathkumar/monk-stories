@@ -74,4 +74,10 @@ Rules:
 | [x] 2026-12-12 | the-cat-and-the-birds | The Cat and the Partridge | Panchatantra | Panchatantra | Book 3 (UNVERIFIED) | Partridge | False piety masking opportunistic exploitation of trust |
 | [x] 2026-12-13 | the-brahmin-and-the-pots | The Brahmin and the Pots of Rice | Panchatantra | Panchatantra | Book 5 (Aparikshitakarakam) (UNVERIFIED) | Svapnakatha | Daydreaming about future gains while ignoring immediate execution |
 
+| [ ] | the-serpent-and-the-rope | The Serpent and the Rope | Vedas & Upanishads | Chandogya Upanishad | Chapter 6 (UNVERIFIED) | Rope | Misperceiving risk or threat where none exists due to conditioned anxiety |
+| [ ] | the-peacocks-dance | The Peacock's Dance | Jataka Tales | Jataka Tales | Nacca Jataka, No. 32 (UNVERIFIED) | Peacock | Overexposing your unique assets to untrustworthy partners |
+| [ ] | the-crow-and-serpent | The Crow and the Serpent | Panchatantra | Panchatantra | Book 1 (Mitra-bheda) (UNVERIFIED) | CrowSerpent | Using indirect allies to eliminate a superior enemy |
+| [ ] | the-sunakkhatta-dispute | Sunakkhatta's Departure | Buddhist Parables | Digha Nikaya | Patika Sutta, DN 24 (UNVERIFIED) | Sunakkhatta | Disgruntled employees rejecting systemic guidance because it lacks flash |
+| [ ] | the-pigeon-and-the-statue | The Golden-Spotted Deer | Jataka Tales | Jataka Tales | Ruru Jataka, No. 482 (UNVERIFIED) | GoldenDeer | Betraying a sanctuary that protects you for a temporary windfall |
+
 <!-- QUEUE:END -->
