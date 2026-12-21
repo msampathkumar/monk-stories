@@ -82,7 +82,7 @@ Rules:
 
 | [x] 2026-12-19 | the-lion-and-the-jackal | The Lion and the Crafty Jackal | Panchatantra | Panchatantra | Book 1 (UNVERIFIED) | CraftyJackal | Attaching yourself to an authority figure to leverage their power while avoiding frontline risk |
 | [x] 2026-12-20 | the-swan-and-golden-feathers | The Golden-Feathered Swan | Jataka Tales | Jataka Tales | Suvarna Hamsa Jataka, No. 136 (UNVERIFIED) | GoldenSwan | Exploiting a sustainable asset greedily until the source of wealth collapses |
-| [ ] | the-ass-in-lion-skin | The Ass in the Lion's Skin | Panchatantra | Panchatantra | Book 4 (Labdhipranasham) (UNVERIFIED) | LionSkinAss | Wearing borrowed prestige to intimidate peers until sound breaks the illusion |
+| [x] 2026-12-21 | the-ass-in-lion-skin | The Ass in the Lion's Skin | Panchatantra | Panchatantra | Book 4 (Labdhipranasham) (UNVERIFIED) | LionSkinAss | Wearing borrowed prestige to intimidate peers until sound breaks the illusion |
 | [ ] | the-wise-merchant-of-seriva | The Wise Merchant of Seriva | Jataka Tales | Jataka Tales | Serivani Jataka, No. 3 (UNVERIFIED) | SerivaMerchant | Recognizing true asset value hidden beneath shabby appearance |
 | [ ] | the-banyan-deer-king | The Banyan Deer King | Jataka Tales | Jataka Tales | Nyagrodhamiga Jataka, No. 12 (UNVERIFIED) | BanyanDeerKing | Offering personal accountability at the top to protect the team from arbitrary executive mandates |
 
