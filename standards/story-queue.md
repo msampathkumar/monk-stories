@@ -83,7 +83,12 @@ Rules:
 | [x] 2026-12-19 | the-lion-and-the-jackal | The Lion and the Crafty Jackal | Panchatantra | Panchatantra | Book 1 (UNVERIFIED) | CraftyJackal | Attaching yourself to an authority figure to leverage their power while avoiding frontline risk |
 | [x] 2026-12-20 | the-swan-and-golden-feathers | The Golden-Feathered Swan | Jataka Tales | Jataka Tales | Suvarna Hamsa Jataka, No. 136 (UNVERIFIED) | GoldenSwan | Exploiting a sustainable asset greedily until the source of wealth collapses |
 | [x] 2026-12-21 | the-ass-in-lion-skin | The Ass in the Lion's Skin | Panchatantra | Panchatantra | Book 4 (Labdhipranasham) (UNVERIFIED) | LionSkinAss | Wearing borrowed prestige to intimidate peers until sound breaks the illusion |
-| [ ] | the-wise-merchant-of-seriva | The Wise Merchant of Seriva | Jataka Tales | Jataka Tales | Serivani Jataka, No. 3 (UNVERIFIED) | SerivaMerchant | Recognizing true asset value hidden beneath shabby appearance |
-| [ ] | the-banyan-deer-king | The Banyan Deer King | Jataka Tales | Jataka Tales | Nyagrodhamiga Jataka, No. 12 (UNVERIFIED) | BanyanDeerKing | Offering personal accountability at the top to protect the team from arbitrary executive mandates |
+| [dup] 2026-11-26 | the-wise-merchant-of-seriva | The Wise Merchant of Seriva | Jataka Tales | Jataka Tales | Serivani Jataka, No. 3 (UNVERIFIED) | SerivaMerchant | Recognizing true asset value hidden beneath shabby appearance |
+| [dup] 2026-11-12 | the-banyan-deer-king | The Banyan Deer King | Jataka Tales | Jataka Tales | Nyagrodhamiga Jataka, No. 12 (UNVERIFIED) | BanyanDeerKing | Offering personal accountability at the top to protect the team from arbitrary executive mandates |
 
+| [ ] | the-palace-dogs-and-the-harness | The Palace Dogs and the Harness | Jataka Tales | Jataka Tales | Kukkura Jataka, No. 22 (UNVERIFIED) | Kukkura | Exposing powerful insiders who shift blame for their damage onto those without a voice |
+| [ ] | drona-and-drupada | Drona and Drupada's Broken Friendship | Mahabharata | Mahabharata | Adi Parva (UNVERIFIED) | Drupada | Humiliating a former peer after promotion and breeding a lifelong rival |
+| [ ] | the-four-friends | The Four Friends and the Hunter | Panchatantra | Panchatantra | Book 2 (Mitra-samprapti) (UNVERIFIED) | Hiranyaka | Building a small loyal alliance whose different skills rescue each member in turn |
+| [ ] | the-elephant-nalagiri | The Elephant Nalagiri | Buddhist Parables | Vinaya Pitaka | Cullavagga VII (UNVERIFIED) | Nalagiri | Meeting a rival's engineered provocation with steady composure instead of retaliation |
+| [ ] | the-simile-of-the-saw | The Simile of the Saw | Buddhist Parables | Majjhima Nikaya | Kakacupama Sutta, MN 21 (UNVERIFIED) | Kakacupama | Keeping self-command when insulted so that a provoker cannot steer your conduct |
 <!-- QUEUE:END -->
