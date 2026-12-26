@@ -90,5 +90,5 @@ Rules:
 | [x] 2026-12-23 | drona-and-drupada | Drona and Drupada's Broken Friendship | Mahabharata | Mahabharata | Adi Parva (UNVERIFIED) | Drupada | Humiliating a former peer after promotion and breeding a lifelong rival |
 | [x] 2026-12-24 | the-four-friends | The Four Friends and the Hunter | Panchatantra | Panchatantra | Book 2 (Mitra-samprapti) (UNVERIFIED) | Hiranyaka | Building a small loyal alliance whose different skills rescue each member in turn |
 | [x] 2026-12-25 | the-elephant-nalagiri | The Elephant Nalagiri | Buddhist Parables | Vinaya Pitaka | Cullavagga VII (UNVERIFIED) | Nalagiri | Meeting a rival's engineered provocation with steady composure instead of retaliation |
-| [ ] | the-simile-of-the-saw | The Simile of the Saw | Buddhist Parables | Majjhima Nikaya | Kakacupama Sutta, MN 21 (UNVERIFIED) | Kakacupama | Keeping self-command when insulted so that a provoker cannot steer your conduct |
+| [x] 2026-12-26 | the-simile-of-the-saw | The Simile of the Saw | Buddhist Parables | Majjhima Nikaya | Kakacupama Sutta, MN 21 (UNVERIFIED) | Kakacupama | Keeping self-command when insulted so that a provoker cannot steer your conduct |
 <!-- QUEUE:END -->
